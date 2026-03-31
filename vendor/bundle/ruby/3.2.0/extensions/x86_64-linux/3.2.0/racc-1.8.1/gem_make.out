@@ -1,0 +1,18 @@
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+/home/kelver/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-89zeyq sitelibdir\=./.gem.20260324-12676-89zeyq clean
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-89zeyq sitelibdir\=./.gem.20260324-12676-89zeyq
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-89zeyq sitelibdir\=./.gem.20260324-12676-89zeyq install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260324-12676-89zeyq/racc
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-89zeyq sitelibdir\=./.gem.20260324-12676-89zeyq clean

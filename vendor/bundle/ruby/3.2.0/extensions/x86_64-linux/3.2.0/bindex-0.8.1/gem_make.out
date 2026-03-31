@@ -1,0 +1,18 @@
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+/home/kelver/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-kfcyaq sitelibdir\=./.gem.20260324-12676-kfcyaq clean
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-kfcyaq sitelibdir\=./.gem.20260324-12676-kfcyaq
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-kfcyaq sitelibdir\=./.gem.20260324-12676-kfcyaq install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20260324-12676-kfcyaq/skiptrace/internal
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-kfcyaq sitelibdir\=./.gem.20260324-12676-kfcyaq clean

@@ -1,0 +1,45 @@
+<h1>Assistente pessoal WhatsApp</h1>
+<p>Sistema online e pronto para responder mensagens.</p>
+
+<% s = TwilioWhatsapp.config_status %>
+<h3>Status Twilio</h3>
+<p><small>Considera <strong>variáveis de ambiente</strong> ou <code>rails credentials</code> (o mesmo que o envio usa).</small></p>
+<ul>
+  <li><strong>Account SID:</strong> <%= s[:account_sid] ? "OK" : "FALTANDO" %></li>
+  <li><strong>Auth Token:</strong> <%= s[:auth_token] ? "OK" : "FALTANDO" %></li>
+  <li><strong>WhatsApp From:</strong> <%= s[:whatsapp_from] %></li>
+</ul>
+
+<% if flash[:notice].present? %>
+  <p style="color: #0a7;"> <%= flash[:notice] %> </p>
+<% end %>
+<% if flash[:alert].present? %>
+  <p style="color: #b00;"> <%= flash[:alert] %> </p>
+<% end %>
+
+<h2>Enviar mensagem (Twilio)</h2>
+<p>
+  Em conta <strong>Trial</strong>, normalmente você usa o <strong>WhatsApp Sandbox</strong> do Twilio.
+  Você precisa entrar no Sandbox do Twilio e mandar a mensagem de “join” para o número do sandbox
+  antes de conseguir receber/enviar mensagens.
+</p>
+<p>
+  <strong>Se o terminal mostrar <code>status=queued</code> mas nada chegar no WhatsApp:</strong>
+  abra o mesmo SID em <em>Twilio Console → Messaging → Logs</em> e veja o status final
+  (<code>delivered</code> / <code>failed</code>).
+  No WhatsApp Web, confira se está logado com o <strong>mesmo número</strong> do campo “Para”
+  e atualize a conversa com o <strong>+1 415 523 8886</strong>.
+</p>
+<%= form_with url: whatsapp_send_path, method: :post, data: { turbo: false } do |f| %>
+  <div>
+    <%= f.label :to, "Para (ex: +55...)" %><br />
+    <%= f.text_field :to, required: true, placeholder: "+5541995273006" %>
+  </div>
+  <div style="margin-top: 8px;">
+    <%= f.label :body, "Mensagem" %><br />
+    <%= f.text_area :body, required: true, rows: 3, placeholder: "Olá!" %>
+  </div>
+  <div style="margin-top: 8px;">
+    <%= f.submit "Enviar" %>
+  </div>
+<% end %>

@@ -1,0 +1,19 @@
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+/home/kelver/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-4viz62 sitelibdir\=./.gem.20260324-12676-4viz62 clean
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-4viz62 sitelibdir\=./.gem.20260324-12676-4viz62
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-4viz62 sitelibdir\=./.gem.20260324-12676-4viz62 install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260324-12676-4viz62/debug
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-4viz62 sitelibdir\=./.gem.20260324-12676-4viz62 clean

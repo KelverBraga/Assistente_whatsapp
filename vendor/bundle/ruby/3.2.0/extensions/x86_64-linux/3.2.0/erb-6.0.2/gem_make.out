@@ -1,0 +1,19 @@
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+/home/kelver/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-ibktew sitelibdir\=./.gem.20260324-12676-ibktew clean
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-ibktew sitelibdir\=./.gem.20260324-12676-ibktew
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-ibktew sitelibdir\=./.gem.20260324-12676-ibktew install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260324-12676-ibktew/erb
+
+current directory: /home/kelver/assitente_whatapp/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260324-12676-ibktew sitelibdir\=./.gem.20260324-12676-ibktew clean
